@@ -1,38 +1,48 @@
-# HRMS Frontend Dashboard  (React + Material UI)
+🌐 Live Frontend Dashboard
 
-This is the **Frontend Dashboard for HRMS Lite**, built using **React, React Router, and Material UI**.
-It provides an **Admin Dashboard and Employee Attendance Interface** integrated with the **FastAPI Backend**.
+Frontend URL:
+https://hrms-frontend-chi.vercel.app
 
-🔗 Live Backend API
+The HRMS Lite Frontend Dashboard is deployed on Vercel and connected to the FastAPI backend.
 
-Backend URL:
+It provides two main interfaces:
+
+👤 Admin Panel
+
+Manage employees
+
+View dashboard statistics
+
+Track employee attendance
+
+Manage HR data
+
+🧑‍💼 Employee Panel
+
+Login as employee
+
+Mark daily attendance
+
+View attendance records
+
+🧪 Demo Usage
+
+To test the system in real-time:
+
+Open the dashboard normally in your browser → Login as Admin
+
+Open the same dashboard in Incognito Mode → Login as Employee
+
+This simulates Admin + Employee interaction simultaneously using the same system.
+
+Frontend Dashboard:
+https://hrms-frontend-chi.vercel.app
+
+Backend API:
 https://hrms-backend-47qq.onrender.com
 
-API Documentation (Swagger UI):
+API Docs (Swagger):
 https://hrms-backend-47qq.onrender.com/docs
-
-You can test all APIs directly from the Swagger interface.
-
-👤 Demo Usage
-
-To test the system in real-time, open the dashboard in two browsers:
-
-Admin Panel
-
-Open the dashboard normally in your browser.
-
-Admin can manage employees, attendance, and view dashboard stats.
-
-Employee Panel
-
-Open the same dashboard in Incognito Mode.
-
-Login as employee and mark attendance.
-
-This allows you to simulate Admin + Employee interaction simultaneously.
-
-
----
 
 # Features
 
