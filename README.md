@@ -1,4 +1,4 @@
-🌐 Live Frontend Dashboard
+🌐 Live Frontend Dashboard 
 
 Frontend URL:
 https://hrms-frontend-chi.vercel.app
@@ -7,7 +7,7 @@ The HRMS Lite Frontend Dashboard is deployed on Vercel and connected to the Fast
 
 It provides two main interfaces:
 
-👤 Admin Panel
+👤 Admin Panel (email:admin1@gmail.com,admin2@gmail.com,admin3@gmail.com ,password:12345 )
 
 Manage employees
 
